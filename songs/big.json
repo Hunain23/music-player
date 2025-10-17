@@ -1,0 +1,11 @@
+[
+  { "folder": "angrysongs", "title": "Angry Mood", "description": "Songs for you" },
+  { "folder": "chillvibes", "title": "Chill Vibes", "description": "Hits to boost your mind" },
+  { "folder": "cs", "title": "Night Changes", "description": "Songs for you" },
+  { "folder": "gymsongs", "title": "Gym Music", "description": "Grind Hard, Play Hard" },
+  { "folder": "happyhits", "title": "Travelling", "description": "Songs for you" },
+  { "folder": "ncs", "title": "NCS Playlist", "description": "Free electronic beats" },
+  { "folder": "partysongs", "title": "Party Hits", "description": "Songs to get the party started" },
+  { "folder": "romantichits", "title": "Romantic Hits", "description": "Love songs for you" },
+  { "folder": "thrillingsongs", "title": "Thrilling Songs", "description": "Get your adrenaline pumping" }
+]
